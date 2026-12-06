@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "runwu-atomwam"
+version = "0.1.0"
+description = "Runwu-AtomWAM: Event-Memory Planner + World-Action Model for RoboDojo"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.7.0",
+    "torchvision>=0.22.0",
+    "transformers>=5.3.0",
+    "diffusers>=0.38.0",
+    "peft>=0.18.0",
+    "accelerate>=1.0.0",
+    "safetensors>=0.5.0",
+    "numpy>=1.26,<2",
+    "pillow>=10.0",
+    "h5py>=3.10",
+    "pyyaml>=6.0",
+    "websockets>=14.0",
+    "huggingface_hub>=0.25.0",
+    "modelscope>=1.18.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["runwu_atomwam*"]
